@@ -1,0 +1,23 @@
+@mixin heading {
+    color: $text_dark-color;
+    font-family: gothampro_medium, sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+}
+
+@mixin text_md {
+    color: $text_dark-color;
+    font-family: gothampro_medium, sans-serif;
+    font-style: normal;
+    font-weight: 400;
+}
+
+@mixin text_r {
+    color: $text_dark-color;
+    font-family: gothampro_regular, sans-serif;
+    font-style: normal;
+    font-weight: 400;
+}
+
+// @include mixinname

@@ -1,0 +1,20 @@
+.footer {
+  margin-top: auto;
+  padding: 35px 0px;
+  background: #252a34;
+
+  &__links {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 18px;
+    line-height: 17px;
+  }
+
+  &__text {
+    color: #a9a9a9;
+    font-size: 14px;
+    line-height: 13px;
+    margin-top: 25px;
+  }
+}
